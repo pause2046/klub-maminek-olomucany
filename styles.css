@@ -205,10 +205,11 @@ dialog .dal{right:16px;bottom:16px}
   :root{--mezera:64px}   /* stejný odstup mezi všemi sekcemi */
   html{scroll-padding-top:92px}
   /* plný pruh za menu, ať kolem něj při posouvání neprosvítá text */
-  .menu{background:none}
+  .menu{background:none;top:6px}   /* pruh sahá 2 px za horní okraj, ať nad ním neprobleskuje text */
   .menu::before,.menu::after{content:"";position:absolute;pointer-events:none}
-  .menu::before{z-index:-2;inset:-8px calc(-1*var(--okraj));background:var(--cervena)}
-  .menu::after{z-index:-1;inset:0;border-radius:14px;background:var(--bila)}
+  .menu::before{z-index:-2;inset:-8px calc(-1*var(--okraj));background:var(--pruh,var(--cervena))}   /* barvu podle sekce počítá script.js */
+  .menu::after{z-index:-1;inset:0;border-radius:14px;background:var(--bila);transition:box-shadow .2s ease}
+  .menu.na-bile::after{box-shadow:0 4px 18px rgb(43 29 30/.16)}   /* ať bílé menu nesplyne s bílým pruhem */
   .hernicka{padding-top:calc(var(--mezera) - 20px);scroll-margin-top:-36px}
   .onas{scroll-margin-top:-8px}   /* pod menu nezůstane bílý proužek */
   .probehlo .noc{padding-top:var(--mezera)}
@@ -219,7 +220,7 @@ dialog .dal{right:16px;bottom:16px}
   .js .menu.rozbalene nav{opacity:1;visibility:visible;transform:none;transition-duration:.2s}
   .menu ul{flex-wrap:wrap}
   .js .menu ul{flex-direction:column;gap:0;padding:8px;font-size:1.0625rem}
-  .uvod{grid-template-columns:minmax(0,1fr)}
+  .uvod{grid-template-columns:minmax(0,1fr);padding-top:42px}   /* o 10 px víc vzduchu mezi menu a nadpisem */
   .uvod h1{font-size:clamp(2.4rem,10.5vw,3rem)}
   .snura{overflow-x:auto;scrollbar-width:none;padding-top:12px;margin-top:8px}   /* na mobilu se posouvá prstem, bez lišty */
   .snura ul{--jednotka:min(3.3vw,19px);gap:14px;padding-inline:20px}

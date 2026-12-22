@@ -36,6 +36,40 @@ if (odkazy.length) {
   if (zAdresy >= 0) { kliknuto = true; oznac(zAdresy); } else zjisti();
 }
 
+// Mobil: pruh za menu má barvu sekce, která pod ním právě projíždí, a mění se přesně na její hraně
+const barevne = [...document.querySelectorAll('.noc, .plakaty, .kontakt')].map((el) => ({ el, barva: getComputedStyle(el).backgroundColor }));
+const cervena = getComputedStyle(document.body).backgroundColor;
+const snih = document.querySelector('.probehlo .snih');
+const barvaListy = document.querySelector('meta[name="theme-color"]');
+const uzky = matchMedia('(max-width: 820px)');
+const obarviPruh = () => {
+  if (!uzky.matches) return;
+  const m = menu.getBoundingClientRect();
+  const vrch = m.top - 8, vyska = m.height + 16;
+  const useky = [];   // [barva, odkud, kam] shora dolů, v pixelech pruhu
+  let konec = 0;
+  for (const { el, barva } of barevne) {
+    const o = el.getBoundingClientRect();
+    let od = o.top;
+    if (snih && el.matches('.plakaty')) { const s = snih.getBoundingClientRect(); od = s.top + s.height * 0.45; }   // bílá začíná už zasněženou vlnou
+    const a = Math.max(od - vrch, 0), b = Math.min(o.bottom - vrch, vyska);
+    if (b <= a) continue;
+    if (useky.length && a < konec) useky[useky.length - 1][2] = a;
+    else if (a > konec) useky.push([cervena, konec, a]);
+    useky.push([barva, a, b]);
+    konec = b;
+  }
+  if (konec < vyska) useky.push([cervena, konec, vyska]);
+  menu.style.setProperty('--pruh', `linear-gradient(${useky.map(([c, a, b]) => `${c} ${a.toFixed(1)}px ${b.toFixed(1)}px`).join(',')})`);
+  const uprostred = useky.find(([, , b]) => b > vyska / 2)[0];
+  menu.classList.toggle('na-bile', uprostred === 'rgb(255, 255, 255)');
+  if (barvaListy.content !== useky[0][0]) barvaListy.content = useky[0][0];   // horní lišta prohlížeče ladí s pruhem
+};
+addEventListener('scroll', obarviPruh, { passive: true });
+addEventListener('resize', obarviPruh);
+addEventListener('load', obarviPruh);
+obarviPruh();
+
 // Šňůra: provaz se prohne a každá věc visí přesně na něm
 const PRUVES = 32;
 const snura = document.querySelector('.snura ul');
