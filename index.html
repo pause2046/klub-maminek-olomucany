@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<title>Klub maminek Olomučany</title>
+<meta name="description" content="Klub maminek Olomučany: aktuální letáky, pravidelná hernička a ohlédnutí za akcemi, které jsme společně zažili.">
+<meta name="theme-color" content="#d98077">
+<link rel="icon" href="img/znak.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="script.js" defer></script>
+</head>
+<body id="nahoru">
+<a class="preskocit" href="#obsah">Přejít na obsah</a>
+
+<div class="lista">
+  <div class="site">
+    <a href="https://www.facebook.com/klubmaminekolomucany" aria-label="Facebook" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 22v-8.500h2.900l.5-3.500H14V7.800c0-1 .4-1.800 1.900-1.800h1.700V2.900c-.4-.1-1.400-.2-2.500-.2-2.700 0-4.600 1.600-4.600 4.600V10H7.500v3.500h3V22z"/></svg></span></a>
+    <a href="https://www.instagram.com/klubmaminekolomucany" aria-label="Instagram" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></span></a>
+  </div>
+</div>
+
+<header class="menu">
+  <a class="logo" href="#nahoru"><img src="img/logo-menu.svg" width="121" height="46" alt="Klub maminek Olomučany"></a>
+  <button class="menu-tlacitko" type="button" aria-expanded="false" aria-controls="navigace">Menu</button>
+  <nav id="navigace" aria-label="Hlavní menu">
+    <ul>
+      <li><a href="#aktuality">Aktuality</a></li>
+      <li><a href="#hernicka">Hernička</a></li>
+      <li><a href="#zazili">Co jsme zažili</a></li>
+      <li><a href="#o-nas">O nás</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="obsah">
+  <section class="uvod">
+    <h1>Klub maminek Olomučany</h1>
+    <p>Najdete zde informace o&nbsp;připravovaných akcích, pravidelných setkáních i&nbsp;ohlédnutí za tím, co jsme společně zažili.</p>
+  </section>
+
+  <!-- AKTUALITY: nový leták = nové <li class="letak">. Formát může být jakýkoli,
+       šířku na šňůře určuje --s (21 = na výšku, 27 = na šířku).
+       Když se letáky nevejdou, šňůra se dá posouvat do strany. -->
+  <section class="snura" id="aktuality" aria-labelledby="h-aktuality">
+    <ul>
+      <li class="cedulka" style="--s:11.5"><h2 id="h-aktuality">Aktuality</h2></li>
+      <li class="letak" style="--s:17.5">
+        <button type="button" data-letak="img/letak-pf-2027.webp"><img src="img/letak-pf-2027.webp" width="1000" height="1167" alt="Vánoční přání Klubu maminek: Krásné Vánoce a PF 2027. Zvětšit."></button>
+        <p>Krásné Vánoce a PF 2027</p>
+      </li>
+      <li class="pradlo" style="--s:6.5" aria-hidden="true">
+        <svg viewBox="0 0 120 124"><path fill="#fff" d="M36 4c8 13 40 13 48 0l34 19-13 31-17-7v73H32V47l-17 7L2 23z"/><path fill="#8fb8df" d="M32 58h56v13H32zM32 84h56v13H32z"/></svg>
+      </li>
+      <li class="letak" style="--s:20.5">
+        <button type="button" data-letak="img/letak-karneval.webp"><img src="img/letak-karneval.webp" width="1200" height="850" alt="Leták: Karneval, neděle 7. února 2027, KC Olomučany. Zvětšit."></button>
+        <p>Karneval v KC Olomučany</p>
+      </li>
+      <li class="letak" style="--s:15">
+        <button type="button" data-letak="img/letak-kviz.webp"><img src="img/letak-kviz.webp" width="1000" height="1000" alt="Leták: 2. olomučanský kvíz, pátek 2. dubna 2027, KC Olomučany. Zvětšit."></button>
+        <p>2. olomučanský kvíz</p>
+      </li>
+      <li class="letak" style="--s:15">
+        <button type="button" data-letak="img/letak-den-deti.webp"><img src="img/letak-den-deti.webp" width="1000" height="1150" alt="Leták: Den dětí, sobota 29. května 2027, Výletiště Bahňák. Zvětšit."></button>
+        <p>Den dětí na Bahňáku</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="hernicka" id="hernicka" aria-labelledby="h-hernicka">
+    <div>
+      <h2 id="h-hernicka">Hernička je každý týden</h2>
+      <p>Potkáváme se pravidelně. Najdete nás na obecním úřadě, Olomučany 123.</p>
+    </div>
+    <ul class="tyden">
+      <li aria-hidden="true"><b>Po</b></li>
+      <li class="hrajeme"><b><abbr title="Úterý">Út</abbr></b><span>16:00 až 18:00</span></li>
+      <li aria-hidden="true"><b>St</b></li>
+      <li class="hrajeme"><b><abbr title="Čtvrtek">Čt</abbr></b><span>10:00 až 12:00</span></li>
+      <li aria-hidden="true"><b>Pá</b></li>
+    </ul>
+  </section>
+
+  <section class="probehlo" id="zazili" aria-labelledby="h-zazili">
+    <!-- Vzhled podle https://okenka.hento.one/ -->
+    <div class="noc">
+      <div class="hvezdy" aria-hidden="true"><span style="--x:4%;--y:10%;--s:1.8rem"></span><span style="--x:13%;--y:24%;--s:0.8rem"></span><span style="--x:27%;--y:7%;--s:1.2rem"></span><span style="--x:88%;--y:8%;--s:1.3rem"></span><span style="--x:95%;--y:22%;--s:2rem"></span><span style="--x:7%;--y:42%;--s:1.2rem"></span><span style="--x:17%;--y:57%;--s:0.7rem"></span><span style="--x:91%;--y:46%;--s:1.1rem"></span><span style="--x:82%;--y:31%;--s:0.8rem"></span><span style="--x:3%;--y:71%;--s:1.7rem"></span><span style="--x:96%;--y:68%;--s:0.9rem"></span><span style="--x:12%;--y:84%;--s:1rem"></span><span style="--x:86%;--y:80%;--s:1.6rem"></span></div>
+      <h2 id="h-zazili">Co jsme společně zažili</h2>
+      <div class="advent">
+        <h3>Adventní okénka <span>Olomučany 2026</span></h3>
+        <div class="okynka" role="img" aria-label="Osm vánočně vyzdobených okének, která se postupně rozsvítí">
+          <img class="zhasnuto" src="img/adventni-okenka.webp" width="1536" height="1024" alt="">
+          <img class="sklo" src="img/adventni-okenka.webp" width="1536" height="1024" alt="" style="--n:2;clip-path:inset(4.00% 76.43% 51.66% 2.99%)">
+          <img class="sklo" src="img/adventni-okenka.webp" width="1536" height="1024" alt="" style="--n:5;clip-path:inset(4.79% 52.99% 53.22% 26.43%)">
+          <img class="sklo" src="img/adventni-okenka.webp" width="1536" height="1024" alt="" style="--n:0;clip-path:inset(11.82% 23.31% 53.22% 48.83%)">
+          <img class="sklo" src="img/adventni-okenka.webp" width="1536" height="1024" alt="" style="--n:7;clip-path:inset(6.35% 3.52% 53.22% 79.56%)">
+          <img class="sklo" src="img/adventni-okenka.webp" width="1536" height="1024" alt="" style="--n:3;clip-path:inset(56.35% 75.91% 11.04% 1.95%)">
+          <img class="sklo" src="img/adventni-okenka.webp" width="1536" height="1024" alt="" style="--n:6;clip-path:inset(54.00% 49.35% 9.47% 24.35%)">
+          <img class="sklo" src="img/adventni-okenka.webp" width="1536" height="1024" alt="" style="--n:1;clip-path:inset(48.54% 28.52% 7.91% 51.43%)">
+          <img class="sklo" src="img/adventni-okenka.webp" width="1536" height="1024" alt="" style="--n:4;clip-path:inset(53.22% 1.43% 9.47% 72.27%)">
+        </div>
+        <p>Ve 24 okénkách se schovalo 24 slov jedné vánoční písničky.</p>
+        <div class="tlacitka">
+          <a class="zlate" href="akce/adventni-okenka/index.html">Více o adventních okénkách</a>
+          <a class="zlate obrys" href="https://okenka.hento.one/" target="_blank" rel="noopener">Web adventních okének</a>
+        </div>
+      </div>
+      <svg class="snih" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 26c180-26 380 22 620 12s420-34 820 2v20H0z"/></svg>
+    </div>
+    <!-- Nová akce: zkopírujte složku v akce/, upravte její index.html a přidejte sem <li>.
+         První tři jsou větší, ostatní menší. -->
+    <ul class="plakaty">
+      <li><a href="akce/nocni-stezka/index.html"><img src="akce/nocni-stezka/nahled.jpg" width="640" height="960" loading="lazy" alt=""><div><h3>Noční stezka s&nbsp;Malým princem</h3><p>14. listopadu 2026</p></div></a></li>
+      <li><a href="akce/swap/index.html"><img src="akce/swap/nahled.jpg" width="640" height="905" loading="lazy" alt=""><div><h3>6. swap</h3><p>6. a&nbsp;7. listopadu 2026</p></div></a></li>
+      <li><a href="akce/jules-verne/index.html"><img src="akce/jules-verne/nahled.jpg" width="640" height="900" loading="lazy" alt=""><div><h3>Po stopách Julese Verna</h3><p>Léto 2026</p></div></a></li>
+      <li><a href="akce/robinsonsky-den-otcu/index.html"><img src="akce/robinsonsky-den-otcu/nahled.jpg" width="640" height="905" loading="lazy" alt=""><div><h3>Robinsonský den otců</h3><p>13. června 2026</p></div></a></li>
+      <li><a href="akce/popelka/index.html"><img src="akce/popelka/nahled.jpg" width="640" height="905" loading="lazy" alt=""><div><h3>Vážně, nevážně s&nbsp;Popelkou</h3><p>15. dubna 2026</p></div></a></li>
+      <li><a href="akce/kviz/index.html"><img src="akce/kviz/nahled.jpg" width="640" height="800" loading="lazy" alt=""><div><h3>Olomučanský kvíz</h3><p>13. března 2026</p></div></a></li>
+      <li><a href="akce/karneval/index.html"><img src="akce/karneval/nahled.jpg" width="640" height="905" loading="lazy" alt=""><div><h3>Dětský karneval</h3><p>28. února 2026</p></div></a></li>
+      <li><a href="akce/koralkovani/index.html"><img src="akce/koralkovani/nahled.jpg" width="640" height="905" loading="lazy" alt=""><div><h3>Vánoční korálkování</h3><p>3. prosince 2025</p></div></a></li>
+      <li><a href="akce/uspavani-broucku/index.html"><img src="akce/uspavani-broucku/nahled.jpg" width="640" height="905" loading="lazy" alt=""><div><h3>Uspávání broučků</h3><p>Říjen 2025</p></div></a></li>
+    </ul>
+  </section>
+
+  <section class="onas" id="o-nas" aria-labelledby="h-onas">
+    <div>
+      <h2 id="h-onas">O nás</h2>
+      <p>Jsme Klub maminek Olomučany, z. s. Pořádáme akce pro děti i&nbsp;dospělé, na kterých se můžeme společně potkat.</p>
+    </div>
+    <div class="kresba"><img src="img/letak-pf-2027.webp" width="1000" height="1167" loading="lazy" alt="Pastelkou nakreslené tři kamarádky, které se drží za ruce, vedle nich stromeček, lucerna a hrnek čaje"></div>
+  </section>
+</main>
+
+<footer class="kontakt" id="kontakt">
+  <h2>Kontakt</h2>
+  <div class="spojeni">
+    <a class="posta" href="mailto:klubmaminekolo@seznam.cz">klubmaminekolo@seznam.cz</a>
+    <ul>
+      <li><a href="https://www.facebook.com/klubmaminekolomucany" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://www.instagram.com/klubmaminekolomucany" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.olomucany.cz/" target="_blank" rel="noopener">Web obce Olomučany</a></li>
+    </ul>
+  </div>
+  <p><span>Klub maminek Olomučany, z.&nbsp;s.</span> <span>Hernička na obecním úřadě, Olomučany 123</span></p>
+</footer>
+</body>
+</html>
